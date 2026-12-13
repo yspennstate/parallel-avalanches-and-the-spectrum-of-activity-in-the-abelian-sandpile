@@ -1,0 +1,76 @@
+Sites are numbered from 0 in row-major order. All paths include x.
+next_extra_S counts marks with another member of S firing after x in the next wave.
+pairs counts (mark,z) for z in S. paths_changed counts different tree paths for those pairs.
+3x3, x=0, 79 simple paths, marks=30016, next=0, next_extra_S=0, pairs=68992, paths_changed=4686
+3x3, x=1, 69 simple paths, marks=33152, next=0, next_extra_S=0, pairs=87808, paths_changed=5740
+3x3, x=2, 79 simple paths, marks=30016, next=0, next_extra_S=0, pairs=68992, paths_changed=4766
+3x3, x=3, 69 simple paths, marks=33152, next=0, next_extra_S=0, pairs=87808, paths_changed=5999
+3x3, x=4, 61 simple paths, marks=37632, next=1152, next_extra_S=0, pairs=112896, paths_changed=7114
+  path from x        original   adaptive   determinant
+  4                     37632      37632         37632
+  4-1                   10864      10864         10864
+  4-3                   10864      10864         10864
+  4-5                   10864      10864         10864
+  4-7                   10864      10864         10864
+  4-1-0                  2911       2911          2911
+  4-1-2                  2911       2911          2911
+  4-3-0                  2911       2911          2911
+  4-3-6                  2911       2911          2911
+  4-5-2                  2911       2911          2911
+  4-5-8                  2911       2911          2911
+  4-7-6                  2911       2911          2911
+  4-7-8                  2911       2911          2911
+  4-1-0-3                 780        780           780
+  4-1-2-5                 780        780           780
+  4-3-0-1                 780        780           780
+  4-3-6-7                 780        780           780
+  4-5-2-1                 780        780           780
+  4-5-8-7                 780        780           780
+  4-7-6-3                 780        780           780
+  4-7-8-5                 780        780           780
+  4-1-0-3-6               209        209           209
+  4-1-2-5-8               209        209           209
+  4-3-0-1-2               209        209           209
+  4-3-6-7-8               209        209           209
+  4-5-2-1-0               209        209           209
+  4-5-8-7-6               209        209           209
+  4-7-6-3-0               209        209           209
+  4-7-8-5-2               209        209           209
+  4-1-0-3-6-7              56         56            56
+  4-1-2-5-8-7              56         56            56
+  4-3-0-1-2-5              56         56            56
+  4-3-6-7-8-5              56         56            56
+  4-5-2-1-0-3              56         56            56
+  4-5-8-7-6-3              56         56            56
+  4-7-6-3-0-1              56         56            56
+  4-7-8-5-2-1              56         56            56
+  4-1-0-3-6-7-8            15         15            15
+  4-1-2-5-8-7-6            15         15            15
+  4-3-0-1-2-5-8            15         15            15
+  4-3-6-7-8-5-2            15         15            15
+  4-5-2-1-0-3-6            15         15            15
+  4-5-8-7-6-3-0            15         15            15
+  4-7-6-3-0-1-2            15         15            15
+  4-7-8-5-2-1-0            15         15            15
+  4-1-0-3-6-7-8-5           4          4             4
+  4-1-2-5-8-7-6-3           4          4             4
+  4-3-0-1-2-5-8-7           4          4             4
+  4-3-6-7-8-5-2-1           4          4             4
+  4-5-2-1-0-3-6-7           4          4             4
+  4-5-8-7-6-3-0-1           4          4             4
+  4-7-6-3-0-1-2-5           4          4             4
+  4-7-8-5-2-1-0-3           4          4             4
+  4-1-0-3-6-7-8-5-2         1          1             1
+  4-1-2-5-8-7-6-3-0         1          1             1
+  4-3-0-1-2-5-8-7-6         1          1             1
+  4-3-6-7-8-5-2-1-0         1          1             1
+  4-5-2-1-0-3-6-7-8         1          1             1
+  4-5-8-7-6-3-0-1-2         1          1             1
+  4-7-6-3-0-1-2-5-8         1          1             1
+  4-7-8-5-2-1-0-3-6         1          1             1
+3x3, x=5, 69 simple paths, marks=33152, next=0, next_extra_S=0, pairs=87808, paths_changed=6062
+3x3, x=6, 79 simple paths, marks=30016, next=0, next_extra_S=0, pairs=68992, paths_changed=4861
+3x3, x=7, 69 simple paths, marks=33152, next=0, next_extra_S=0, pairs=87808, paths_changed=6051
+3x3, x=8, 79 simple paths, marks=30016, next=0, next_extra_S=0, pairs=68992, paths_changed=4860
+3x4, x=5, 230 simple paths, marks=1597596, next=61516, next_extra_S=8645, pairs=5539545, paths_changed=473590
+Passed for every path, including the singleton and paths with empty complement.

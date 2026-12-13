@@ -1,0 +1,19 @@
+Degree-six wired 2 x 3 x 1 box. Sites in row order 0 1 2 / 3 4 5.
+46656 stable configurations, 37835 recurrent, 37835 trees.
+Cycle (0, 1, 4, 3)  w = 78/5405  w mu = (4/1081, 19/5405, 19/5405, 4/1081)
+Cycle (1, 2, 5, 4)  w = 78/5405  w mu = (19/5405, 4/1081, 4/1081, 19/5405)
+Cycle (0, 1, 2, 5, 4, 3)  w = 22/37835  w mu = (4/37835, 3/37835, 4/37835, 4/37835, 3/37835, 4/37835)
+site  base  parent  cycles  burning mean
+0  5/2  2245/15134  144/37835  100344/37835
+1  5/2  16601/75670  269/37835  103157/37835
+2  5/2  2245/15134  144/37835  100344/37835
+3  5/2  2245/15134  144/37835  100344/37835
+4  5/2  16601/75670  269/37835  103157/37835
+5  5/2  2245/15134  144/37835  100344/37835
+Wired site 0  recurrent = 6708  surviving cycles = 1
+Wired site 1  recurrent = 6930  surviving cycles = 0
+Wired site 2  recurrent = 6708  surviving cycles = 1
+Wired site 3  recurrent = 6708  surviving cycles = 1
+Wired site 4  recurrent = 6930  surviving cycles = 0
+Wired site 5  recurrent = 6708  surviving cycles = 1
+All ordered parent and cycle terms, 36 site means and 16 change coefficients passed.

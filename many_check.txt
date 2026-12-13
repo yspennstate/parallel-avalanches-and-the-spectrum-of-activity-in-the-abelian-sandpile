@@ -1,0 +1,4 @@
+ m  L centres  |B1|  |B2| (T1(c)-s, T2(c-e2)-s, T2(w)-s)
+14 29       1     1     1 [(2, 1, 3)]
+24 49      16    16    16 [(2, 1, 3)]
+Burning, two waves, final piles, timings and both local tests passed.

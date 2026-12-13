@@ -1,0 +1,8 @@
+ r   L      work  sites  min  max  t(v)  iso(v)
+ 2  21    324802     24    2    4    14      18
+ 3  27    922066     72    4    6    17      23
+ 4  33   2109442    240    4    8    20      28
+ 6  45   7519426   1008    6   12    26      38
+On B, both isolated times equal |z|_1 + 2(r+1-z3),
+the actual first time equals |z|_1 + 2 and the lead equals 2(r-z3).
+Two waves, odometers, final piles, interior clocks and exact formulas passed.

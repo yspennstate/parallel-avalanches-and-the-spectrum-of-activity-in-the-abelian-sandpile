@@ -1,0 +1,4 @@
+L=2  piles=192  additions=768  {'waves': 224, 'multiple': 0, 'shifted': 0, 'max_duration': 4, 'max_work': 4}
+L=2  ticks=1136  tested frequencies=6  maximum absolute error=2.1e-13
+L=3  piles=100352  additions=903168  {'waves': 290304, 'multiple': 1152, 'shifted': 504, 'max_duration': 9, 'max_work': 10}
+Finite checks passed.
