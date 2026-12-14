@@ -1,5 +1,7 @@
 # Parallel avalanches and the spectrum of activity in the Abelian sandpile
 
+DOI: [10.5281/zenodo.25173035](https://doi.org/10.5281/zenodo.25173035)
+
 Yitzchak Shmalo, December 2026.
 
 Paper: [parallel-avalanches-sandpile.pdf](parallel-avalanches-sandpile.pdf) (145 pages), source [parallel-avalanches-sandpile.tex](parallel-avalanches-sandpile.tex). The proofs have not yet been independently refereed.
